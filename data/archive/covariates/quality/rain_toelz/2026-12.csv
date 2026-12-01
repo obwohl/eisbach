@@ -4,3 +4,11 @@ timestamp,range,hampel,jump,frozen,missing,duplicate,conflicting_duplicate,subho
 2026-12-01 02:00:00+00:00,False,False,False,False,True,False,False,False,v1
 2026-12-01 03:00:00+00:00,False,False,False,False,True,False,False,False,v1
 2026-12-01 04:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-01 05:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-01 06:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-01 07:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-01 08:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-01 09:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-01 10:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-01 11:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-01 12:00:00+00:00,False,False,False,False,True,False,False,False,v1
