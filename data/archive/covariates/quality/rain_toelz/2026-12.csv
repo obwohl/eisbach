@@ -116,3 +116,11 @@ timestamp,range,hampel,jump,frozen,missing,duplicate,conflicting_duplicate,subho
 2026-12-05 18:00:00+00:00,False,False,False,False,True,False,False,False,v1
 2026-12-05 19:00:00+00:00,False,False,False,False,True,False,False,False,v1
 2026-12-05 20:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-05 21:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-05 22:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-05 23:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-06 00:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-06 01:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-06 02:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-06 03:00:00+00:00,False,False,False,False,True,False,False,False,v1
+2026-12-06 04:00:00+00:00,False,False,False,False,True,False,False,False,v1
