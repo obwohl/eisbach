@@ -1,0 +1,10 @@
+{
+  "url": "https://api.brightsky.dev/weather",
+  "params": {
+    "dwd_station_id": "02290",
+    "date": "2026-12-05T11:00:00+00:00",
+    "last_date": "2026-12-08T20:00:00+00:00"
+  },
+  "fetched_at": "2026-12-08 20:00:00+00:00",
+  "sha256": "eea1d601d209f397ac0d031c5007329f927ae1c9044c44634d32720b931e4cdd"
+}
